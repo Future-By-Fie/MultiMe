@@ -48,7 +48,7 @@ Developers, designers and commercial partners can open an issue with technical f
 
 ## Licensing
 
-Copyright © 2026 Future-by-Fie. No open-source license is granted yet. Public access to the repository does not imply permission to reuse the code. Contact the project owner about licensing or collaboration.
+The source code in this repository is licensed under the [MIT License](./LICENSE). You may use, modify, distribute and commercially use the code covered by that license, subject to its terms, including preservation of the copyright and license notices. The MIT License does not grant rights to the Future-by-Fie name, logos or trademarks, or to third-party materials not covered by it.
 
 
 ## Try the interactive demo
